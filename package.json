@@ -1,0 +1,13 @@
+{
+  "name": "padeltrace",
+  "version": "1.0.0",
+  "description": "Padel match scoring tracker for Zepp OS (Amazfit) smartwatches with a phone companion.",
+  "type": "module",
+  "scripts": {
+    "test": "node test/engine.test.js"
+  },
+  "devDependencies": {
+    "@zeppos/zeus-cli": "^1.9.3",
+    "zeppos-app-utils": "^1.0.0"
+  }
+}

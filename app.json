@@ -1,0 +1,58 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 28213,
+    "appName": "PadelTrace",
+    "appType": "app",
+    "version": {
+      "code": 17,
+      "name": "1.6.2"
+    },
+    "icon": "icon.png",
+    "vender": "PadelTrace",
+    "description": "Padel match scoring, history and rotation tracker."
+  },
+  "permissions": [
+    "device:os.bluetooth.ble",
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "minVersion": "4.0",
+      "compatible": "4.0",
+      "target": "4.0"
+    }
+  },
+  "targets": {
+    "active-max": {
+      "module": {
+        "page": {
+          "pages": ["pages/home", "pages/index", "pages/setup", "pages/history", "pages/scoreboard", "pages/games", "pages/settings"]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "setting": {
+          "path": "setting/index"
+        }
+      },
+      "platforms": [
+        {
+          "name": "genevawn",
+          "deviceSource": 10813697
+        },
+        {
+          "name": "genevaw",
+          "deviceSource": 10813699
+        }
+      ],
+      "designWidth": 480
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "PadelTrace"
+    }
+  },
+  "defaultLanguage": "en-US"
+}
